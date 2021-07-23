@@ -1,5 +1,5 @@
 ### configurações:
-#   exportar  {  default  as  RegistrationMail  }  de  './RegistrationMail' ;
+ exportar  {  default  as  RegistrationMail  }  de  './RegistrationMail' ;
 
 # user controler
 importar  passwordGenerator  de  'password-generator' ;
