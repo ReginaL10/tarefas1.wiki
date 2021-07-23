@@ -131,7 +131,7 @@ export  default  {
   porta : processo . env . REDIS_PORT ,
 } ;
 
-
+git push.origin read
 
 [para assistir a aula](https://www.youtube.com/watch?v=mRHpgEF5JGU)
 
