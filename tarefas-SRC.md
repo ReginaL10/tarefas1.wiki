@@ -1,7 +1,7 @@
 ### configurações:
  exportar  {  default  as  RegistrationMail  }  de  './RegistrationMail' ;
 
-# user controler
+####  user controler
 importar  passwordGenerator  de  'password-generator' ;
 
 import  Queue  from  '../lib/Queue' ;
@@ -22,7 +22,7 @@ export  default  {
   }
 } ;
 
-# registration mail
+####  registration mail
 importar  correio  de  '../lib/Mail' ;
 
 export  default  {
@@ -48,21 +48,22 @@ export  default  {
   } ,
 } ;
 
-# index.js: exportar  {  default  as  RegistrationMail  }  de  './RegistrationMail' ;
+####  index.js
+ exportar  {  default  as  RegistrationMail  }  de  './RegistrationMail' ;
 
-# Mail.js
+####  Mail.js
 importar  nodemailer  de  'nodemailer' ;
 importar  mailConfig  de  '../../config/mail' ;
 
 exportar  nodemailer padrão  . createTransport ( mailConfig ) ;
 
-# Queue.js
+####  Queue.js
 import  'dotenv / config' ;
 
 import  Queue  from  './app/lib/Queue' ;
 
 Queue . processo ( ) ; 
-# continua;
+#### Queue.js;
   
 importar  fila  de  'touro' ;
 importar  redisConfig  de  '../../config/redis' ;
@@ -95,7 +96,7 @@ export  default  {
   }
 } ;
 
-# server
+####  server
 import  'dotenv / config' ;
 importar  expresso  de  'expresso' ;
 importar  BullBoard  de  'bull-board' ;
@@ -115,8 +116,8 @@ app . ouvir ( 8080 ,  ( )  =>  {
   console . log ( 'Servidor rodando na porta 8080' ) ;
 } ) ;
 
-# configurações
-## mail
+####  configurações
+####  mail
 export  default  {
   host : processo . env . MAIL_HOST ,
   porta : processo . env . MAIL_PORT ,
@@ -125,7 +126,7 @@ export  default  {
     passar : processo . env . MAIL_PASS
   } ,
 } ;
-## redis.js
+####  redis.js
 export  default  {
   host : processo . env . REDIS_HOST ,
   porta : processo . env . REDIS_PORT ,
